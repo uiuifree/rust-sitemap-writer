@@ -15,7 +15,7 @@ documentation = "https://docs.rs/sitemap-writer"
 homepage = "https://github.com/uiuifree/rust-sitemap-writer"
 
 [dependencies]
-html-escape = "0.2.13"
+html-escape = "0.3.1"
 flate2 = { version = "1", optional = true }
 
 [features]
